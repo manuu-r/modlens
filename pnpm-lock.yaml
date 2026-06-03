@@ -10,10 +10,10 @@ importers:
     dependencies:
       '@devvit/reddit':
         specifier: 0.12.24
-        version: 0.12.24(@devvit/server@0.12.24(twirp-ts@2.5.0))(twirp-ts@2.5.0)
+        version: 0.12.24(@devvit/server@0.13.2(twirp-ts@2.5.0))(twirp-ts@2.5.0)
       '@devvit/redis':
         specifier: ^0.12.24
-        version: 0.12.24(@devvit/server@0.12.24(twirp-ts@2.5.0))(twirp-ts@2.5.0)
+        version: 0.12.24(@devvit/server@0.13.2(twirp-ts@2.5.0))(twirp-ts@2.5.0)
       '@devvit/shared-types':
         specifier: 0.12.24
         version: 0.12.24(twirp-ts@2.5.0)
@@ -21,14 +21,14 @@ importers:
         specifier: 0.12.24
         version: 0.12.24(twirp-ts@2.5.0)(vite@8.0.11(@types/node@25.6.2))
       '@devvit/web':
-        specifier: 0.12.24
-        version: 0.12.24(twirp-ts@2.5.0)
+        specifier: 0.13.2
+        version: 0.13.2(twirp-ts@2.5.0)
       '@hono/node-server':
         specifier: 2.0.2
         version: 2.0.2(hono@4.12.18)
       devvit:
         specifier: 0.12.24
-        version: 0.12.24(@devvit/server@0.12.24(twirp-ts@2.5.0))(@devvit/shared@0.12.24(twirp-ts@2.5.0))(@types/node@25.6.2)(google-protobuf@3.21.4)(typescript@6.0.3)
+        version: 0.12.24(@devvit/server@0.13.2(twirp-ts@2.5.0))(@devvit/shared@0.13.2(twirp-ts@2.5.0))(@types/node@25.6.2)(google-protobuf@3.21.4)(typescript@6.0.3)
       hono:
         specifier: 4.12.18
         version: 4.12.18
@@ -110,35 +110,41 @@ packages:
   '@devvit/builders@0.12.24':
     resolution: {integrity: sha512-Hb0ZKoPDQbFUEMuZl7Z0JATg41XjreeK65baJIgzZkF6yZNEwTsSjwLis+39UAgnUF4HQq0qScLNh1bTyrdl6A==}
 
-  '@devvit/cache@0.12.24':
-    resolution: {integrity: sha512-gOGpgrhimAqxFUGkTo3wSsJgOgVesmUfbXwhFnjAHTsy2ei3EwY5xWht9No1TLH+IK5vyYsAPPabDSLovfrlVA==}
+  '@devvit/cache@0.13.2':
+    resolution: {integrity: sha512-2dax8q+2J3ad8pysw53Z8iwQTsR2Q5hGhO+c9abVPRpCz9zVRXLqAa9DdlbjFjDaJ8nW+pr65wioNVYd+3gs3g==}
 
   '@devvit/cli@0.12.24':
     resolution: {integrity: sha512-MaLqiUR60Py7YgXaYE4r2kiiSfixfjbFFRcuPQa1lkUhFJN7/yx8Zh1OU9IUgEuBCDq0DOM0X6nggkAZdQSihQ==}
     engines: {node: '>=20'}
     hasBin: true
 
-  '@devvit/client@0.12.24':
-    resolution: {integrity: sha512-38ALXSqWY04QkvE9VIraLlHIEUAur7UaWCUHSx89CMm4qdxXgkR54tIqHeBaa3P0KQEBMRjKtR556LHBm3/hug==}
+  '@devvit/client@0.13.2':
+    resolution: {integrity: sha512-6tT5/tIEkttPxzYOgdpN046SZ/xsoaVt2+rqF7UH6uJmCl/cUxHUa1djoYTU8XTjhPKrtG93ExSjNFtXF68+Ig==}
 
   '@devvit/linkers@0.12.24':
     resolution: {integrity: sha512-chLv47f0ViJxJNRJPYOcqkwUHlCVdMsMH7qqjZdIg3JajO1QNc5q0kCash7O+eChh4jd2B/zKdJuqhkmB92psQ==}
 
-  '@devvit/media@0.12.24':
-    resolution: {integrity: sha512-tKt+e1TvDW2jMztTUKaJo3X7nju1xlA8VEpyVZtrL4IWq6HNUfFfZ1ZhqCCG6OvR2oYsGn2A5POSWmMOp+HLcA==}
+  '@devvit/media@0.13.2':
+    resolution: {integrity: sha512-AeCLK4dqE/oiUPiqgqEzAyRf1y6wjwyVeR79AVdVIDkI3BeMfMj89d0OBKP0+4lcAPn9jgJoHBAxyndbzm3JQg==}
     peerDependencies:
       '@devvit/server': '*'
 
   '@devvit/metrics@0.12.24':
     resolution: {integrity: sha512-wBL99Sv36JsWfxGst8E/EMlS7IQglvXf5D4TiwGIpVsGgawmsOHtwB3A2ot7iMPrGyG7olDtokfDOWK9IA8RSg==}
 
-  '@devvit/notifications@0.12.24':
-    resolution: {integrity: sha512-QWygoUeMY9HEhjfIbrO8LTYyD8yl7ivcn5Mua6Vd7+uK2RM0HhEaUnClKDslZf/+AS2X09e/oaIiQFxjsNjThA==}
+  '@devvit/metrics@0.13.2':
+    resolution: {integrity: sha512-yYAMEtA5VOexLdeKG/tkBOtZ1G+6FxE7Ys41OuubhOZBRl+lDivanfI/3pXCH2SKtxult6kFn1s21sps0YpTRw==}
+
+  '@devvit/notifications@0.13.2':
+    resolution: {integrity: sha512-y22tD6PZ64A8FAsz/JtUmnOrZTKoZQxcwtiJ5dVxASaPfcxYApWqjMBNAq7/AYLZ56qfiHgCJFs5zdujzlfzTQ==}
     peerDependencies:
       '@devvit/server': '*'
 
   '@devvit/payments@0.12.24':
     resolution: {integrity: sha512-XrjfJiNdRkovaxwy0VPMjkJ848xIR4Xcv6zVT6/qOOzUohIriYOohYCQtPDAO5iEOtAW/iz31sFdfYlP3/sk6g==}
+
+  '@devvit/payments@0.13.2':
+    resolution: {integrity: sha512-jBcV3YVq5N3HpYgRmY7s4QtrtbNWDDqvaNBXWXExF8InRFblgl5VDe1lMCpff+OoifnfHkquWAgP6oqTQzrPWQ==}
 
   '@devvit/protos@0.12.24':
     resolution: {integrity: sha512-OwUQ/gZZx9ZwW1Lrylx55g1w8Elr8BNSMfRCOUm+JGnTNu0WI4mmHT650pMjRSmjD3QgJXzVI/Bj7R8/trv9wQ==}
@@ -148,11 +154,22 @@ packages:
       twirp-ts:
         optional: true
 
+  '@devvit/protos@0.13.2':
+    resolution: {integrity: sha512-CG+5GiZoM1Kt6fy1cNW6nn7rgVtGRn/lI+S+BP3/9MoXch3xGue9lhj+YqGOCiGaTyiXvPUJm5u/kXqYzuqqOg==}
+    peerDependencies:
+      twirp-ts: ^2.5.0
+    peerDependenciesMeta:
+      twirp-ts:
+        optional: true
+
   '@devvit/public-api@0.12.24':
     resolution: {integrity: sha512-/lfjmZQysmJw2m3rhIOZK+EH1o5YQ3NU9X/0ha2eIVQPBhlPfiyQq4O4kQr9Odg9p5I3nqTs2xiIl5B0Tu6HBQ==}
 
-  '@devvit/realtime@0.12.24':
-    resolution: {integrity: sha512-g8zZWnKMrqr4NjxsojdO/mS5yYCICT/2s6gqI13tH/gdBxUw0LKZ1mxO0oUjX0v+fXIDcWwL57Gnw1h/e9PtPA==}
+  '@devvit/public-api@0.13.2':
+    resolution: {integrity: sha512-I9NShYemUZ3OpuvZoekgc0WF4EYC+n4pZ+Qz6TYuOiSBiac+rhPjDaQDssMslzUUpJChtFRGIcxJuigss7Uu5w==}
+
+  '@devvit/realtime@0.13.2':
+    resolution: {integrity: sha512-SoQlM/7q/EZb3DFX00v/98wqiombr7bSF5q7rp4lmanATPnFRriZFsxg33os0jFL4J944Dsg/tgZ6NFzP0EeJQ==}
     peerDependencies:
       '@devvit/client': '*'
       '@devvit/server': '*'
@@ -162,29 +179,48 @@ packages:
     peerDependencies:
       '@devvit/server': '*'
 
+  '@devvit/reddit@0.13.2':
+    resolution: {integrity: sha512-mRKJjC0CiQl/I/JzIgvrtBEfwvWvjod3zAC+LnsWEDPOcNAC0J9MesIadzfal0T86vL2B07R7L8HgdNsltTPEw==}
+    peerDependencies:
+      '@devvit/server': '*'
+
   '@devvit/redis@0.12.24':
     resolution: {integrity: sha512-xvmcgR4whkatWHxQLvhfWHalarpHmXDPcwjSB0jDScIWJLV2eNR4w6WMUa/SXDab/4KnSNAice4f1ju0d/LIbA==}
     peerDependencies:
       '@devvit/server': '*'
 
-  '@devvit/scheduler@0.12.24':
-    resolution: {integrity: sha512-vOMXNkKU9riOH4ixavjky0y5KVTXV6kSSU5WFbURqPJhnbnVaA9Qw3wicyhtsi+RTAf8b8F6ahZ50kahjVx7sw==}
+  '@devvit/redis@0.13.2':
+    resolution: {integrity: sha512-3Cki68p/bXZ/HHn7qTKMexAXW7FBtBpIgmYMhhhUy8FuLpDxd5atCocQ6Scee0M3ObjDywaXTN8Yk9rcR4Dllw==}
+    peerDependencies:
+      '@devvit/server': '*'
+
+  '@devvit/scheduler@0.13.2':
+    resolution: {integrity: sha512-S2WyuUrnUN2YdIC7Yax1vDzf1VhUbiAbdM3PJja+v6utpyW88GCLuiKNOstlWeO4NhjJ3Oe8y/DfZu7vtHSVcg==}
     peerDependencies:
       '@devvit/server': '*'
 
   '@devvit/server@0.12.24':
     resolution: {integrity: sha512-7d/Xrk9Su6lphC+/QRdpwZcEUUbQgMDnrkpvlhJyNrLuMDlGH9y5yp3cHdvhygWVWqavrFM9N5ljKrMi3cJXfA==}
 
-  '@devvit/settings@0.12.24':
-    resolution: {integrity: sha512-bgZ6MyaVlUa1HLwhAauIQ1a28rku2zsvSSbbFab/VuAjK0WJmHzcPDrMT8nA/c8PUJKOiq9Fe7+MjkLTc54zrA==}
+  '@devvit/server@0.13.2':
+    resolution: {integrity: sha512-va/jUMZ9L5AaIwTC+TImzkFftQNU5TOIR7x+EVg7//5B+rK9nC9dIk7S82irbf9uINWpwRKX5wWPq0uCQlCrxQ==}
+
+  '@devvit/settings@0.13.2':
+    resolution: {integrity: sha512-3SKNMs1OtmnSL0bgSmQk+P6BlEOlw1tGvd6xoJ6R+7ToxD/HfvEbyYYre0k+7hKjSk+l2/NkCNmgrh1Y6K5LtQ==}
     peerDependencies:
       '@devvit/server': '*'
 
   '@devvit/shared-types@0.12.24':
     resolution: {integrity: sha512-/C9ombRnx/JDVJljyXB1PmugIx0Oe61odqVnfsZGUo0B5Cb4FOxRL/f16S8UnBYV1zZZrnJpAbxZV3duM1W83w==}
 
+  '@devvit/shared-types@0.13.2':
+    resolution: {integrity: sha512-OZdAfyxUDmPwfDf6F7qQwk6VotWrO86X7Qyl/zh+jldKlqt7G4elacHjFarowmfn38YlxQuw3k0awo0aw6NR8Q==}
+
   '@devvit/shared@0.12.24':
     resolution: {integrity: sha512-GHUyaA9e5MW15BLJ0hSDKJIcosTcvmRauH0M5gTjzQ2VABeW06rmVE0WHqzDpIymGlwuzN1HLFvB3M0Wpuggcg==}
+
+  '@devvit/shared@0.13.2':
+    resolution: {integrity: sha512-qo4jFgsBoqfrPgo27KiAae6oCACrIIFPnwPNLuuthbRFgdEiwTr8eqBmSdf8dtEtmmPr875yLQqWeqrR484JlQ==}
 
   '@devvit/splash@0.12.24':
     resolution: {integrity: sha512-dUY7mf90VhfzGouRx42bimnMdL4rJuq68yI9nUOO7eqEqZUMPhPsBo7l1rT3THY+9jP+j1TqD7VEhCR3VK3RXQ==}
@@ -194,11 +230,11 @@ packages:
     peerDependencies:
       vite: '>=6.0.0'
 
-  '@devvit/web-view-scripts@0.12.24':
-    resolution: {integrity: sha512-vkGA090LZI0e/ngB90QQ9AR3IgH31n2gc/fBVVKrN+ZvAdP509VtlDcOApBanvHnF74JED1IGc9r/gVeaeGMIQ==}
+  '@devvit/web-view-scripts@0.13.2':
+    resolution: {integrity: sha512-zcE18/3IsMuNZJb8Q+JntnP/xtJrXJgh13R2wzkCMv/mNjpoe/IsOtLAkaeu7cPhOfjmgYbGuSunwEhpuskS8g==}
 
-  '@devvit/web@0.12.24':
-    resolution: {integrity: sha512-OUEUcGJUnQYkjk3v3NX6oOVUw4YbeTT5HnDwMUpVsCA9YzTpw5bR0cg59yjvWVk0djvJvxaJMUhTxWl6iWOSyQ==}
+  '@devvit/web@0.13.2':
+    resolution: {integrity: sha512-fCJxfZhghyHfIXP+d0RzmLf5YVsbXf9+GWN3HLQpnTn7E2bulIo8WA5mfa3Fj9VFaCeZLZVGVznHLyXUMGjqig==}
 
   '@emnapi/core@1.10.0':
     resolution: {integrity: sha512-yq6OkJ4p82CAfPl0u9mQebQHKPJkY7WrIuk205cTYnYe+k2Z8YBh11FrbRG/H6ihirqcacOgl2BIO8oyMQLeXw==}
@@ -2535,12 +2571,12 @@ snapshots:
 
   '@csstools/css-tokenizer@3.0.4': {}
 
-  '@devvit/build-pack@0.12.24(@devvit/server@0.12.24(twirp-ts@2.5.0))(@devvit/shared@0.12.24(twirp-ts@2.5.0))(twirp-ts@2.5.0)':
+  '@devvit/build-pack@0.12.24(@devvit/server@0.13.2(twirp-ts@2.5.0))(@devvit/shared@0.13.2(twirp-ts@2.5.0))(twirp-ts@2.5.0)':
     dependencies:
       '@devvit/payments': 0.12.24(twirp-ts@2.5.0)
       '@devvit/protos': 0.12.24(twirp-ts@2.5.0)
-      '@devvit/server': 0.12.24(twirp-ts@2.5.0)
-      '@devvit/shared': 0.12.24(twirp-ts@2.5.0)
+      '@devvit/server': 0.13.2(twirp-ts@2.5.0)
+      '@devvit/shared': 0.13.2(twirp-ts@2.5.0)
       '@devvit/shared-types': 0.12.24(twirp-ts@2.5.0)
       '@devvit/splash': 0.12.24(twirp-ts@2.5.0)
       '@types/node': 20.14.12
@@ -2551,10 +2587,10 @@ snapshots:
     transitivePeerDependencies:
       - twirp-ts
 
-  '@devvit/builders@0.12.24(@devvit/server@0.12.24(twirp-ts@2.5.0))(@devvit/shared@0.12.24(twirp-ts@2.5.0))(twirp-ts@2.5.0)':
+  '@devvit/builders@0.12.24(@devvit/server@0.13.2(twirp-ts@2.5.0))(@devvit/shared@0.13.2(twirp-ts@2.5.0))(twirp-ts@2.5.0)':
     dependencies:
-      '@devvit/build-pack': 0.12.24(@devvit/server@0.12.24(twirp-ts@2.5.0))(@devvit/shared@0.12.24(twirp-ts@2.5.0))(twirp-ts@2.5.0)
-      '@devvit/linkers': 0.12.24(@devvit/server@0.12.24(twirp-ts@2.5.0))(@devvit/shared@0.12.24(twirp-ts@2.5.0))(twirp-ts@2.5.0)
+      '@devvit/build-pack': 0.12.24(@devvit/server@0.13.2(twirp-ts@2.5.0))(@devvit/shared@0.13.2(twirp-ts@2.5.0))(twirp-ts@2.5.0)
+      '@devvit/linkers': 0.12.24(@devvit/server@0.13.2(twirp-ts@2.5.0))(@devvit/shared@0.13.2(twirp-ts@2.5.0))(twirp-ts@2.5.0)
       '@devvit/protos': 0.12.24(twirp-ts@2.5.0)
       '@devvit/shared-types': 0.12.24(twirp-ts@2.5.0)
     transitivePeerDependencies:
@@ -2562,19 +2598,19 @@ snapshots:
       - '@devvit/shared'
       - twirp-ts
 
-  '@devvit/cache@0.12.24(twirp-ts@2.5.0)':
+  '@devvit/cache@0.13.2(twirp-ts@2.5.0)':
     dependencies:
-      '@devvit/redis': 0.12.24(@devvit/server@0.12.24(twirp-ts@2.5.0))(twirp-ts@2.5.0)
-      '@devvit/server': 0.12.24(twirp-ts@2.5.0)
-      '@devvit/shared-types': 0.12.24(twirp-ts@2.5.0)
+      '@devvit/redis': 0.13.2(@devvit/server@0.13.2(twirp-ts@2.5.0))(twirp-ts@2.5.0)
+      '@devvit/server': 0.13.2(twirp-ts@2.5.0)
+      '@devvit/shared-types': 0.13.2(twirp-ts@2.5.0)
     transitivePeerDependencies:
       - twirp-ts
 
-  '@devvit/cli@0.12.24(@devvit/server@0.12.24(twirp-ts@2.5.0))(@devvit/shared@0.12.24(twirp-ts@2.5.0))(@types/node@25.6.2)(google-protobuf@3.21.4)(typescript@6.0.3)':
+  '@devvit/cli@0.12.24(@devvit/server@0.13.2(twirp-ts@2.5.0))(@devvit/shared@0.13.2(twirp-ts@2.5.0))(@types/node@25.6.2)(google-protobuf@3.21.4)(typescript@6.0.3)':
     dependencies:
-      '@devvit/build-pack': 0.12.24(@devvit/server@0.12.24(twirp-ts@2.5.0))(@devvit/shared@0.12.24(twirp-ts@2.5.0))(twirp-ts@2.5.0)
-      '@devvit/builders': 0.12.24(@devvit/server@0.12.24(twirp-ts@2.5.0))(@devvit/shared@0.12.24(twirp-ts@2.5.0))(twirp-ts@2.5.0)
-      '@devvit/linkers': 0.12.24(@devvit/server@0.12.24(twirp-ts@2.5.0))(@devvit/shared@0.12.24(twirp-ts@2.5.0))(twirp-ts@2.5.0)
+      '@devvit/build-pack': 0.12.24(@devvit/server@0.13.2(twirp-ts@2.5.0))(@devvit/shared@0.13.2(twirp-ts@2.5.0))(twirp-ts@2.5.0)
+      '@devvit/builders': 0.12.24(@devvit/server@0.13.2(twirp-ts@2.5.0))(@devvit/shared@0.13.2(twirp-ts@2.5.0))(twirp-ts@2.5.0)
+      '@devvit/linkers': 0.12.24(@devvit/server@0.13.2(twirp-ts@2.5.0))(@devvit/shared@0.13.2(twirp-ts@2.5.0))(twirp-ts@2.5.0)
       '@devvit/protos': 0.12.24(twirp-ts@2.5.0)
       '@devvit/public-api': 0.12.24(twirp-ts@2.5.0)
       '@devvit/shared-types': 0.12.24(twirp-ts@2.5.0)
@@ -2623,18 +2659,18 @@ snapshots:
       - typescript
       - utf-8-validate
 
-  '@devvit/client@0.12.24(twirp-ts@2.5.0)':
+  '@devvit/client@0.13.2(twirp-ts@2.5.0)':
     dependencies:
-      '@devvit/protos': 0.12.24(twirp-ts@2.5.0)
-      '@devvit/shared': 0.12.24(twirp-ts@2.5.0)
-      '@devvit/shared-types': 0.12.24(twirp-ts@2.5.0)
-      '@devvit/web-view-scripts': 0.12.24(twirp-ts@2.5.0)
+      '@devvit/protos': 0.13.2(twirp-ts@2.5.0)
+      '@devvit/shared': 0.13.2(twirp-ts@2.5.0)
+      '@devvit/shared-types': 0.13.2(twirp-ts@2.5.0)
+      '@devvit/web-view-scripts': 0.13.2(twirp-ts@2.5.0)
     transitivePeerDependencies:
       - twirp-ts
 
-  '@devvit/linkers@0.12.24(@devvit/server@0.12.24(twirp-ts@2.5.0))(@devvit/shared@0.12.24(twirp-ts@2.5.0))(twirp-ts@2.5.0)':
+  '@devvit/linkers@0.12.24(@devvit/server@0.13.2(twirp-ts@2.5.0))(@devvit/shared@0.13.2(twirp-ts@2.5.0))(twirp-ts@2.5.0)':
     dependencies:
-      '@devvit/build-pack': 0.12.24(@devvit/server@0.12.24(twirp-ts@2.5.0))(@devvit/shared@0.12.24(twirp-ts@2.5.0))(twirp-ts@2.5.0)
+      '@devvit/build-pack': 0.12.24(@devvit/server@0.13.2(twirp-ts@2.5.0))(@devvit/shared@0.13.2(twirp-ts@2.5.0))(twirp-ts@2.5.0)
       '@devvit/protos': 0.12.24(twirp-ts@2.5.0)
       '@devvit/shared-types': 0.12.24(twirp-ts@2.5.0)
     transitivePeerDependencies:
@@ -2642,10 +2678,10 @@ snapshots:
       - '@devvit/shared'
       - twirp-ts
 
-  '@devvit/media@0.12.24(@devvit/server@0.12.24(twirp-ts@2.5.0))(twirp-ts@2.5.0)':
+  '@devvit/media@0.13.2(@devvit/server@0.13.2(twirp-ts@2.5.0))(twirp-ts@2.5.0)':
     dependencies:
-      '@devvit/protos': 0.12.24(twirp-ts@2.5.0)
-      '@devvit/server': 0.12.24(twirp-ts@2.5.0)
+      '@devvit/protos': 0.13.2(twirp-ts@2.5.0)
+      '@devvit/server': 0.13.2(twirp-ts@2.5.0)
     transitivePeerDependencies:
       - twirp-ts
 
@@ -2655,11 +2691,17 @@ snapshots:
     transitivePeerDependencies:
       - twirp-ts
 
-  '@devvit/notifications@0.12.24(@devvit/server@0.12.24(twirp-ts@2.5.0))(twirp-ts@2.5.0)':
+  '@devvit/metrics@0.13.2(twirp-ts@2.5.0)':
     dependencies:
-      '@devvit/protos': 0.12.24(twirp-ts@2.5.0)
-      '@devvit/server': 0.12.24(twirp-ts@2.5.0)
-      '@devvit/shared-types': 0.12.24(twirp-ts@2.5.0)
+      '@devvit/protos': 0.13.2(twirp-ts@2.5.0)
+    transitivePeerDependencies:
+      - twirp-ts
+
+  '@devvit/notifications@0.13.2(@devvit/server@0.13.2(twirp-ts@2.5.0))(twirp-ts@2.5.0)':
+    dependencies:
+      '@devvit/protos': 0.13.2(twirp-ts@2.5.0)
+      '@devvit/server': 0.13.2(twirp-ts@2.5.0)
+      '@devvit/shared-types': 0.13.2(twirp-ts@2.5.0)
     transitivePeerDependencies:
       - twirp-ts
 
@@ -2672,7 +2714,23 @@ snapshots:
     transitivePeerDependencies:
       - twirp-ts
 
+  '@devvit/payments@0.13.2(twirp-ts@2.5.0)':
+    dependencies:
+      '@devvit/protos': 0.13.2(twirp-ts@2.5.0)
+      '@devvit/public-api': 0.13.2(twirp-ts@2.5.0)
+      '@devvit/server': 0.13.2(twirp-ts@2.5.0)
+      '@devvit/shared-types': 0.13.2(twirp-ts@2.5.0)
+    transitivePeerDependencies:
+      - twirp-ts
+
   '@devvit/protos@0.12.24(twirp-ts@2.5.0)':
+    dependencies:
+      protobufjs: 7.5.4
+      rxjs: 7.8.1
+    optionalDependencies:
+      twirp-ts: 2.5.0
+
+  '@devvit/protos@0.13.2(twirp-ts@2.5.0)':
     dependencies:
       protobufjs: 7.5.4
       rxjs: 7.8.1
@@ -2692,42 +2750,72 @@ snapshots:
     transitivePeerDependencies:
       - twirp-ts
 
-  '@devvit/realtime@0.12.24(@devvit/client@0.12.24(twirp-ts@2.5.0))(@devvit/server@0.12.24(twirp-ts@2.5.0))(twirp-ts@2.5.0)':
+  '@devvit/public-api@0.13.2(twirp-ts@2.5.0)':
     dependencies:
-      '@devvit/client': 0.12.24(twirp-ts@2.5.0)
-      '@devvit/protos': 0.12.24(twirp-ts@2.5.0)
-      '@devvit/server': 0.12.24(twirp-ts@2.5.0)
-      '@devvit/shared': 0.12.24(twirp-ts@2.5.0)
-      '@devvit/shared-types': 0.12.24(twirp-ts@2.5.0)
+      '@devvit/metrics': 0.13.2(twirp-ts@2.5.0)
+      '@devvit/protos': 0.13.2(twirp-ts@2.5.0)
+      '@devvit/shared': 0.13.2(twirp-ts@2.5.0)
+      '@devvit/shared-types': 0.13.2(twirp-ts@2.5.0)
+      base64-js: 1.5.1
+      clone-deep: 4.0.1
+      jwt-decode: 4.0.0
+      moderndash: 4.0.0
+    transitivePeerDependencies:
+      - twirp-ts
+
+  '@devvit/realtime@0.13.2(@devvit/client@0.13.2(twirp-ts@2.5.0))(@devvit/server@0.13.2(twirp-ts@2.5.0))(twirp-ts@2.5.0)':
+    dependencies:
+      '@devvit/client': 0.13.2(twirp-ts@2.5.0)
+      '@devvit/protos': 0.13.2(twirp-ts@2.5.0)
+      '@devvit/server': 0.13.2(twirp-ts@2.5.0)
+      '@devvit/shared': 0.13.2(twirp-ts@2.5.0)
+      '@devvit/shared-types': 0.13.2(twirp-ts@2.5.0)
       rxjs: 7.8.1
     transitivePeerDependencies:
       - twirp-ts
 
-  '@devvit/reddit@0.12.24(@devvit/server@0.12.24(twirp-ts@2.5.0))(twirp-ts@2.5.0)':
+  '@devvit/reddit@0.12.24(@devvit/server@0.13.2(twirp-ts@2.5.0))(twirp-ts@2.5.0)':
     dependencies:
       '@devvit/protos': 0.12.24(twirp-ts@2.5.0)
       '@devvit/public-api': 0.12.24(twirp-ts@2.5.0)
-      '@devvit/server': 0.12.24(twirp-ts@2.5.0)
+      '@devvit/server': 0.13.2(twirp-ts@2.5.0)
       '@devvit/shared': 0.12.24(twirp-ts@2.5.0)
       '@devvit/shared-types': 0.12.24(twirp-ts@2.5.0)
       '@devvit/splash': 0.12.24(twirp-ts@2.5.0)
     transitivePeerDependencies:
       - twirp-ts
 
-  '@devvit/redis@0.12.24(@devvit/server@0.12.24(twirp-ts@2.5.0))(twirp-ts@2.5.0)':
+  '@devvit/reddit@0.13.2(@devvit/server@0.13.2(twirp-ts@2.5.0))(twirp-ts@2.5.0)':
+    dependencies:
+      '@devvit/protos': 0.13.2(twirp-ts@2.5.0)
+      '@devvit/server': 0.13.2(twirp-ts@2.5.0)
+      '@devvit/shared': 0.13.2(twirp-ts@2.5.0)
+      '@devvit/shared-types': 0.13.2(twirp-ts@2.5.0)
+    transitivePeerDependencies:
+      - twirp-ts
+
+  '@devvit/redis@0.12.24(@devvit/server@0.13.2(twirp-ts@2.5.0))(twirp-ts@2.5.0)':
     dependencies:
       '@devvit/protos': 0.12.24(twirp-ts@2.5.0)
-      '@devvit/server': 0.12.24(twirp-ts@2.5.0)
+      '@devvit/server': 0.13.2(twirp-ts@2.5.0)
       '@devvit/shared-types': 0.12.24(twirp-ts@2.5.0)
     transitivePeerDependencies:
       - twirp-ts
 
-  '@devvit/scheduler@0.12.24(@devvit/server@0.12.24(twirp-ts@2.5.0))(twirp-ts@2.5.0)':
+  '@devvit/redis@0.13.2(@devvit/server@0.13.2(twirp-ts@2.5.0))(twirp-ts@2.5.0)':
     dependencies:
-      '@devvit/protos': 0.12.24(twirp-ts@2.5.0)
-      '@devvit/server': 0.12.24(twirp-ts@2.5.0)
-      '@devvit/shared': 0.12.24(twirp-ts@2.5.0)
-      '@devvit/shared-types': 0.12.24(twirp-ts@2.5.0)
+      '@devvit/protos': 0.13.2(twirp-ts@2.5.0)
+      '@devvit/server': 0.13.2(twirp-ts@2.5.0)
+      '@devvit/shared-types': 0.13.2(twirp-ts@2.5.0)
+    transitivePeerDependencies:
+      - twirp-ts
+
+  '@devvit/scheduler@0.13.2(@devvit/server@0.13.2(twirp-ts@2.5.0))(twirp-ts@2.5.0)':
+    dependencies:
+      '@devvit/protos': 0.13.2(twirp-ts@2.5.0)
+      '@devvit/server': 0.13.2(twirp-ts@2.5.0)
+      '@devvit/shared': 0.13.2(twirp-ts@2.5.0)
+      '@devvit/shared-types': 0.13.2(twirp-ts@2.5.0)
     transitivePeerDependencies:
       - twirp-ts
 
@@ -2740,12 +2828,21 @@ snapshots:
     transitivePeerDependencies:
       - twirp-ts
 
-  '@devvit/settings@0.12.24(@devvit/server@0.12.24(twirp-ts@2.5.0))(twirp-ts@2.5.0)':
+  '@devvit/server@0.13.2(twirp-ts@2.5.0)':
     dependencies:
-      '@devvit/protos': 0.12.24(twirp-ts@2.5.0)
-      '@devvit/server': 0.12.24(twirp-ts@2.5.0)
-      '@devvit/shared': 0.12.24(twirp-ts@2.5.0)
-      '@devvit/shared-types': 0.12.24(twirp-ts@2.5.0)
+      '@devvit/protos': 0.13.2(twirp-ts@2.5.0)
+      '@devvit/public-api': 0.13.2(twirp-ts@2.5.0)
+      '@devvit/shared': 0.13.2(twirp-ts@2.5.0)
+      '@devvit/shared-types': 0.13.2(twirp-ts@2.5.0)
+    transitivePeerDependencies:
+      - twirp-ts
+
+  '@devvit/settings@0.13.2(@devvit/server@0.13.2(twirp-ts@2.5.0))(twirp-ts@2.5.0)':
+    dependencies:
+      '@devvit/protos': 0.13.2(twirp-ts@2.5.0)
+      '@devvit/server': 0.13.2(twirp-ts@2.5.0)
+      '@devvit/shared': 0.13.2(twirp-ts@2.5.0)
+      '@devvit/shared-types': 0.13.2(twirp-ts@2.5.0)
     transitivePeerDependencies:
       - twirp-ts
 
@@ -2757,10 +2854,25 @@ snapshots:
     transitivePeerDependencies:
       - twirp-ts
 
+  '@devvit/shared-types@0.13.2(twirp-ts@2.5.0)':
+    dependencies:
+      '@devvit/protos': 0.13.2(twirp-ts@2.5.0)
+      jsonschema: 1.4.1
+      uuid: 14.0.0
+    transitivePeerDependencies:
+      - twirp-ts
+
   '@devvit/shared@0.12.24(twirp-ts@2.5.0)':
     dependencies:
       '@devvit/protos': 0.12.24(twirp-ts@2.5.0)
       '@devvit/shared-types': 0.12.24(twirp-ts@2.5.0)
+    transitivePeerDependencies:
+      - twirp-ts
+
+  '@devvit/shared@0.13.2(twirp-ts@2.5.0)':
+    dependencies:
+      '@devvit/protos': 0.13.2(twirp-ts@2.5.0)
+      '@devvit/shared-types': 0.13.2(twirp-ts@2.5.0)
     transitivePeerDependencies:
       - twirp-ts
 
@@ -2778,30 +2890,30 @@ snapshots:
     transitivePeerDependencies:
       - twirp-ts
 
-  '@devvit/web-view-scripts@0.12.24(twirp-ts@2.5.0)':
+  '@devvit/web-view-scripts@0.13.2(twirp-ts@2.5.0)':
     dependencies:
-      '@devvit/protos': 0.12.24(twirp-ts@2.5.0)
-      '@devvit/shared': 0.12.24(twirp-ts@2.5.0)
-      '@devvit/shared-types': 0.12.24(twirp-ts@2.5.0)
+      '@devvit/protos': 0.13.2(twirp-ts@2.5.0)
+      '@devvit/shared': 0.13.2(twirp-ts@2.5.0)
+      '@devvit/shared-types': 0.13.2(twirp-ts@2.5.0)
       html-to-image: 1.11.13
       jwt-decode: 4.0.0
     transitivePeerDependencies:
       - twirp-ts
 
-  '@devvit/web@0.12.24(twirp-ts@2.5.0)':
+  '@devvit/web@0.13.2(twirp-ts@2.5.0)':
     dependencies:
-      '@devvit/cache': 0.12.24(twirp-ts@2.5.0)
-      '@devvit/client': 0.12.24(twirp-ts@2.5.0)
-      '@devvit/media': 0.12.24(@devvit/server@0.12.24(twirp-ts@2.5.0))(twirp-ts@2.5.0)
-      '@devvit/notifications': 0.12.24(@devvit/server@0.12.24(twirp-ts@2.5.0))(twirp-ts@2.5.0)
-      '@devvit/payments': 0.12.24(twirp-ts@2.5.0)
-      '@devvit/realtime': 0.12.24(@devvit/client@0.12.24(twirp-ts@2.5.0))(@devvit/server@0.12.24(twirp-ts@2.5.0))(twirp-ts@2.5.0)
-      '@devvit/reddit': 0.12.24(@devvit/server@0.12.24(twirp-ts@2.5.0))(twirp-ts@2.5.0)
-      '@devvit/redis': 0.12.24(@devvit/server@0.12.24(twirp-ts@2.5.0))(twirp-ts@2.5.0)
-      '@devvit/scheduler': 0.12.24(@devvit/server@0.12.24(twirp-ts@2.5.0))(twirp-ts@2.5.0)
-      '@devvit/server': 0.12.24(twirp-ts@2.5.0)
-      '@devvit/settings': 0.12.24(@devvit/server@0.12.24(twirp-ts@2.5.0))(twirp-ts@2.5.0)
-      '@devvit/shared': 0.12.24(twirp-ts@2.5.0)
+      '@devvit/cache': 0.13.2(twirp-ts@2.5.0)
+      '@devvit/client': 0.13.2(twirp-ts@2.5.0)
+      '@devvit/media': 0.13.2(@devvit/server@0.13.2(twirp-ts@2.5.0))(twirp-ts@2.5.0)
+      '@devvit/notifications': 0.13.2(@devvit/server@0.13.2(twirp-ts@2.5.0))(twirp-ts@2.5.0)
+      '@devvit/payments': 0.13.2(twirp-ts@2.5.0)
+      '@devvit/realtime': 0.13.2(@devvit/client@0.13.2(twirp-ts@2.5.0))(@devvit/server@0.13.2(twirp-ts@2.5.0))(twirp-ts@2.5.0)
+      '@devvit/reddit': 0.13.2(@devvit/server@0.13.2(twirp-ts@2.5.0))(twirp-ts@2.5.0)
+      '@devvit/redis': 0.13.2(@devvit/server@0.13.2(twirp-ts@2.5.0))(twirp-ts@2.5.0)
+      '@devvit/scheduler': 0.13.2(@devvit/server@0.13.2(twirp-ts@2.5.0))(twirp-ts@2.5.0)
+      '@devvit/server': 0.13.2(twirp-ts@2.5.0)
+      '@devvit/settings': 0.13.2(@devvit/server@0.13.2(twirp-ts@2.5.0))(twirp-ts@2.5.0)
+      '@devvit/shared': 0.13.2(twirp-ts@2.5.0)
     transitivePeerDependencies:
       - twirp-ts
 
@@ -3624,9 +3736,9 @@ snapshots:
 
   detect-libc@2.1.2: {}
 
-  devvit@0.12.24(@devvit/server@0.12.24(twirp-ts@2.5.0))(@devvit/shared@0.12.24(twirp-ts@2.5.0))(@types/node@25.6.2)(google-protobuf@3.21.4)(typescript@6.0.3):
+  devvit@0.12.24(@devvit/server@0.13.2(twirp-ts@2.5.0))(@devvit/shared@0.13.2(twirp-ts@2.5.0))(@types/node@25.6.2)(google-protobuf@3.21.4)(typescript@6.0.3):
     dependencies:
-      '@devvit/cli': 0.12.24(@devvit/server@0.12.24(twirp-ts@2.5.0))(@devvit/shared@0.12.24(twirp-ts@2.5.0))(@types/node@25.6.2)(google-protobuf@3.21.4)(typescript@6.0.3)
+      '@devvit/cli': 0.12.24(@devvit/server@0.13.2(twirp-ts@2.5.0))(@devvit/shared@0.13.2(twirp-ts@2.5.0))(@types/node@25.6.2)(google-protobuf@3.21.4)(typescript@6.0.3)
     transitivePeerDependencies:
       - '@devvit/server'
       - '@devvit/shared'
