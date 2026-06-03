@@ -24,7 +24,7 @@
   "dependencies": {
     "@devvit/reddit": "0.12.24",
     "@devvit/redis": "^0.12.24",
-    "@devvit/shared-types": "0.12.24",
+    "@devvit/shared-types": "0.13.2",
     "@devvit/start": "0.12.24",
     "@devvit/web": "0.12.24",
     "@hono/node-server": "2.0.2",
